@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Reflection?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finialprojectcode.lostcontroller">
+   <children>
+      <AnchorPane layoutX="14.0" layoutY="14.0" prefHeight="590.0" prefWidth="820.0" style="-fx-background-color: white;" AnchorPane.bottomAnchor="-14.0" AnchorPane.leftAnchor="14.0" AnchorPane.rightAnchor="-6.0" AnchorPane.topAnchor="14.0">
+         <children>
+            <Label layoutX="163.0" layoutY="56.0" text="Report Lost Item" textFill="#245194">
+               <font>
+                  <Font name="Ageo Trial Semi Bold" size="31.0" />
+               </font>
+               <effect>
+                  <Reflection />
+               </effect>
+            </Label>
+            <GridPane hgap="10.0" layoutX="135.0" layoutY="171.0" style="-fx-background-color: white; -fx-background-radius: 6; -fx-border-radius: 6; -fx-border-color: transparent;" vgap="12.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="278.33331298828125" minWidth="10.0" prefWidth="150.0" />
+                  <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" minWidth="10.0" prefWidth="279.66668701171875" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="36.0" minHeight="10.0" prefHeight="27.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="83.0" minHeight="10.0" prefHeight="83.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <Label alignment="CENTER" prefHeight="18.0" prefWidth="267.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Item Name" />
+                  <TextField id="nameField" fx:id="nameField" promptText="e.g. Black Samsung phone" style="-fx-background-color: #F8FAFC; -fx-border-color: black; -fx-background-radius: 6; -fx-border-radius: 6; -fx-prompt-text-fill: black;" styleClass="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 7; -fx-font-size: 13px;" GridPane.columnIndex="1" />
+                  <Label alignment="CENTER" prefHeight="18.0" prefWidth="287.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Category" GridPane.rowIndex="1" />
+                  <ComboBox id="categoryBox" fx:id="categoryBox" maxWidth="1.7976931348623157E308" prefHeight="27.0" prefWidth="282.0" promptText="Select category" style="-fx-background-color: #F8FAFC; -fx-prompt-text-fill: black; -fx-border-color: black; -fx-background-radius: 6; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                     <items>
+                        <FXCollections fx:factory="observableArrayList">
+                           <String fx:value="ID Card" />
+                           <String fx:value="Wallet" />
+                           <String fx:value="Phone" />
+                           <String fx:value="Laptop / Tablet" />
+                           <String fx:value="Books / Notes" />
+                           <String fx:value="Keys" />
+                           <String fx:value="Bag" />
+                           <String fx:value="Bottle" />
+                           <String fx:value="Calculator" />
+                           <String fx:value="Other" />
+                        </FXCollections>
+                     </items>
+                  </ComboBox>
+                  <Label alignment="CENTER" prefHeight="63.0" prefWidth="266.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Description" GridPane.rowIndex="2" />
+                  <TextField id="descriptionArea" fx:id="descriptionArea" promptText="Colour, brand, marks on the item" style="-fx-background-color: #F8FAFC; -fx-prompt-text-fill: black; -fx-border-color: black; -fx-background-radius: 6; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                  <Label alignment="CENTER" prefHeight="18.0" prefWidth="275.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Place Found" GridPane.rowIndex="3" />
+                  <TextField id="placeField" fx:id="placeField" promptText="e.g. Library" style="-fx-background-color: #F8FAFC; -fx-prompt-text-fill: black; -fx-border-color: black; -fx-background-radius: 6; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                  <Label alignment="CENTER" prefHeight="18.0" prefWidth="279.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Date Found" GridPane.rowIndex="4" />
+                  <DatePicker id="datePicker" fx:id="datePicker" maxWidth="1.7976931348623157E308" style="-fx-background-color: #F8FAFC; -fx-prompt-text-fill: black; -fx-border-color: black; -fx-background-radius: 6; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                  <Label alignment="CENTER" prefHeight="18.0" prefWidth="270.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Phone no" GridPane.rowIndex="5" />
+                  <TextField id="keptAtField" fx:id="phoneno" promptText="Current contact" style="-fx-background-color: #F8FAFC; -fx-border-color: black; -fx-background-radius: 6; -fx-prompt-text-fill: black; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+               </children>
+            </GridPane>
+            <Button id="cancelButton" fx:id="cancelButton" layoutX="481.0" layoutY="526.0" mnemonicParsing="false" onAction="#Oncencelclick" prefHeight="31.0" prefWidth="103.0" style="-fx-background-color: transparent; -fx-text-fill: #334155; -fx-background-radius: 8; -fx-cursor: hand; -fx-border-radius: 20; -fx-border-color: black;" text="Cancel">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Button>
+            <Button id="submitButton" fx:id="submitButton" layoutX="329.0" layoutY="526.0" mnemonicParsing="false" onAction="#onSubmitclick" prefHeight="31.0" prefWidth="107.0" style="-fx-background-color: transparent; -fx-font-weight: bold; -fx-background-radius: 8; -fx-cursor: hand; -fx-border-color: black; -fx-border-radius: 20;" text="Submit" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

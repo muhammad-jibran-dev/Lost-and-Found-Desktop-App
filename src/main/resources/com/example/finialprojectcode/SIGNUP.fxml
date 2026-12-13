@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="pane" prefHeight="720.0" prefWidth="1280.0" style="-fx-background-image: ..\images\pexels-eberhardgross-28701196.jpg;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finialprojectcode.signupcontroller">
+   <children>
+      <ImageView fx:id="bgimage" fitHeight="720.0" fitWidth="1280.0" layoutX="164.0" layoutY="21.0" pickOnBounds="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@../../../images/pexels-eberhardgross-28701196.jpg" />
+         </image>
+      </ImageView>
+      <Button fx:id="backbtn" layoutX="34.0" layoutY="651.0" mnemonicParsing="false" onAction="#Onbackbtnclick" prefHeight="47.0" prefWidth="107.0" style="-fx-background-color: rgba(15, 23, 42, 0.75); -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 13; -fx-background-radius: 20; -fx-cursor: hand;" text="Back" AnchorPane.leftAnchor="20.0" AnchorPane.topAnchor="20.0">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Button>
+      <VBox alignment="CENTER" layoutX="482.0" layoutY="104.0" prefHeight="420.0" prefWidth="380.0" spacing="15.0" style="-fx-background-color: rgba(15, 23, 42, 0.80); -fx-background-radius: 16; -fx-border-color: rgba(255, 255, 255, 0.2); -fx-border-radius: 16; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.45), 15, 0, 0, 5);">
+         <padding>
+            <Insets bottom="29.0" left="29.0" right="29.0" top="29.0" />
+         </padding>
+         <children>
+            <Label fx:id="welcomelabel" prefHeight="32.0" prefWidth="121.0" style="-fx-text-fill: White; -fx-font-weight: bold; -fx-font-size: 24;" text="WELCOME">
+               <font>
+                  <Font name="System Bold Italic" size="22.0" />
+               </font>
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0" startX="0.2985781990521327">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color opacity="0.5199999809265137" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.09210526198148727" green="0.1412280648946762" blue="0.8289473652839661" opacity="0.5199999809265137" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Label>
+            <TextField fx:id="tfreg" prefHeight="38.0" prefWidth="300.0" promptText="Reg no" style="-fx-background-color: white; -fx-background-radius: 8; -fx-padding: 0 12 0 12; -fx-font-size: 14;" />
+            <TextField fx:id="tfname" prefHeight="38.0" prefWidth="300.0" promptText="Name" style="-fx-background-color: white; -fx-background-radius: 8; -fx-padding: 0 12 0 12; -fx-font-size: 14;" />
+            <TextField fx:id="tfphone" prefHeight="38.0" prefWidth="300.0" promptText="Phone no" style="-fx-background-color: white; -fx-background-radius: 8; -fx-padding: 0 12 0 12; -fx-font-size: 14;" />
+            <PasswordField fx:id="tfpassword" prefHeight="38.0" prefWidth="300.0" promptText="Password" style="-fx-background-color: white; -fx-background-radius: 8; -fx-padding: 0 12 0 12; -fx-font-size: 14;" />
+            <Button fx:id="signupbtn" mnemonicParsing="false" onAction="#Onsignupclick" prefHeight="40.0" prefWidth="120.0" style="-fx-background-color: #2563EB; -fx-border-color: white; -fx-border-radius: 5px; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14; -fx-background-radius: 8; -fx-cursor: hand;" text="SIGN UP">
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

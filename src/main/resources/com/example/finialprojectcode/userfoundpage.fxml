@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="700.0" style="-fx-background-color: #F1F5F9;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finialprojectcode.UserFoundPageController">
+    <top>
+        <HBox prefHeight="45.0" prefWidth="700.0" style="-fx-background-color: #1E293B; -fx-padding: 18;" BorderPane.alignment="CENTER">
+            <children>
+                <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefHeight="44.0" prefWidth="700.0" style="-fx-text-fill: #FFFFFF; -fx-font-weight: Bold; -fx-font-size: 22;" text="Report a found item" HBox.hgrow="ALWAYS">
+                    <font>
+                        <Font name="Arial Bold Italic" size="28.0" />
+                    </font>
+                </Label>
+            </children>
+        </HBox>
+    </top>
+    <center>
+        <ScrollPane fitToWidth="true" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #F1F5F9;" BorderPane.alignment="CENTER">
+            <content>
+                <VBox prefHeight="200.0" prefWidth="100.0" spacing="15.0" style="-fx-background-color: #FFFFFF; -fx-border-color: #CBD5E1; -fx-background-radius: 10; -fx-border-radius: 10;">
+                    <padding>
+                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+                    </padding>
+                    <children>
+                        <Label style="-fx-text-fill: #0F172A; -fx-font-weight: bold; -fx-font-size: 16;" text="Item details">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <GridPane hgap="10.0" vgap="12.0">
+                            <columnConstraints>
+                                <ColumnConstraints hgrow="SOMETIMES" maxWidth="278.33331298828125" minWidth="10.0" prefWidth="150.0" />
+                                <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" minWidth="10.0" prefWidth="279.66668701171875" />
+                            </columnConstraints>
+                            <rowConstraints>
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="80.0" prefHeight="80.0" valignment="CENTER" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                            </rowConstraints>
+                            <children>
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="267.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Item Name" />
+                                <TextField id="nameField" fx:id="nameField" promptText="e.g. Black Samsung phone" style="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-background-radius: 6; -fx-border-radius: 6;" styleClass="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 7; -fx-font-size: 13px;" GridPane.columnIndex="1" />
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="287.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Category" GridPane.rowIndex="1" />
+                                <ComboBox id="categoryBox" fx:id="categoryBox" maxWidth="1.7976931348623157E308" prefHeight="27.0" prefWidth="282.0" promptText="Select category" style="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-background-radius: 6; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                    <items>
+                                        <FXCollections fx:factory="observableArrayList">
+                                            <String fx:value="ID Card" />
+                                            <String fx:value="Wallet" />
+                                            <String fx:value="Phone" />
+                                            <String fx:value="Laptop / Tablet" />
+                                            <String fx:value="Books / Notes" />
+                                            <String fx:value="Keys" />
+                                            <String fx:value="Bag" />
+                                            <String fx:value="Bottle" />
+                                            <String fx:value="Calculator" />
+                                            <String fx:value="Other" />
+                                        </FXCollections>
+                                    </items>
+                                </ComboBox>
+                                <Label alignment="CENTER" prefHeight="63.0" prefWidth="266.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Item Image" GridPane.rowIndex="2" />
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="275.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Place Found" GridPane.rowIndex="3" />
+                                <TextField id="placeField" fx:id="placeField" promptText="e.g. Library" style="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-background-radius: 6; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="279.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Date Found" GridPane.rowIndex="4" />
+                                <DatePicker id="datePicker" fx:id="datePicker" maxWidth="1.7976931348623157E308" style="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-background-radius: 6; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="270.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Kept At" GridPane.rowIndex="5" />
+                                <TextField id="keptAtField" fx:id="keptAtField" promptText="e.g. Security Office" style="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-background-radius: 6; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                        <HBox alignment="CENTER_LEFT" maxWidth="1.7976931348623157E308" prefHeight="100.0" prefWidth="200.0" spacing="12.0" style="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-background-radius: 6; -fx-border-radius: 6;" styleClass="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 7; -fx-font-size: 13px;" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                           <children>
+                              <Button fx:id="chooseImageButton" mnemonicParsing="false" style="-fx-background-color: E2E8F0; -fx-text-fill: 1E293B; -fx-font-weight: bold; -fx-font-size: white; -fx-background-radius: 6; -fx-cursor: hand;" text="Choose Image">
+                                 <padding>
+                                    <Insets bottom="7.0" left="14.0" right="14.0" top="7.0" />
+                                 </padding>
+                                 <effect>
+                                    <DropShadow>
+                                       <color>
+                                          <Color opacity="0.20000000298023224" />
+                                       </color>
+                                    </DropShadow>
+                                 </effect>
+                              </Button>
+                              <ImageView fx:id="imagePreview" fitHeight="70.0" fitWidth="90.0" pickOnBounds="true" preserveRatio="true" />
+                              <Label fx:id="imageNameLabel" style="-fx-text-fill: #64748B; -fx-font-style: Italic;" text="No Image Choosen" />
+                           </children>
+                           <padding>
+                              <Insets bottom="3.0" left="6.0" right="6.0" top="3.0" />
+                           </padding>
+                        </HBox>
+                            </children>
+                        </GridPane>
+                        <Separator prefWidth="200.0" />
+                        <Label style="-fx-text-fill: #0F172A; -fx-font-weight: bold; -fx-font-size: 16;" text="Verification questions">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label style="-fx-text-fill: #64748B; -fx-font-size: 12;" text="Write 3 questions that only the real owner can answer. A claimer must answer at least 2 correctly. The answers are never shown to anyone." wrapText="true" />
+                        <GridPane hgap="10.0" vgap="12.0">
+                            <columnConstraints>
+                                <ColumnConstraints hgrow="SOMETIMES" maxWidth="278.33331298828125" minWidth="10.0" prefWidth="150.0" />
+                                <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" minWidth="10.0" prefWidth="279.66668701171875" />
+                            </columnConstraints>
+                            <rowConstraints>
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                            </rowConstraints>
+                            <children>
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="267.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Question 1" />
+                                <TextField id="question1Field" fx:id="question1Field" promptText="e.g. What is the phone wallpaper?" GridPane.columnIndex="1" />
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="267.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Answer 1" GridPane.rowIndex="1" />
+                                <TextField id="answer1Field" fx:id="answer1Field" promptText="Answer to question 1" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="267.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Question 2" GridPane.rowIndex="2" />
+                                <TextField id="question2Field" fx:id="question2Field" promptText="Question 2" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="267.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Answer 2" GridPane.rowIndex="3" />
+                                <TextField id="answer2Field" fx:id="answer2Field" promptText="Answer to question 2" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="267.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Question 3" GridPane.rowIndex="4" />
+                                <TextField id="question3Field" fx:id="question3Field" promptText="Question 3" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                                <Label alignment="CENTER" prefHeight="18.0" prefWidth="267.0" style="-fx-text-fill: #334155; -fx-font-weight: bold; -fx-font-size: 13;" text="Answer 3" GridPane.rowIndex="5" />
+                                <TextField id="answer3Field" fx:id="answer3Field" promptText="Answer to question 3" style="-fx-background-color: #F8FAFC; -fx-border-color: #CBD5E1; -fx-background-radius: 6; -fx-border-radius: 6;" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                            </children>
+                        </GridPane>
+                        <Label fx:id="messageLabel" maxWidth="1.7976931348623157E308" style="-fx-text-fill: red;" wrapText="true" />
+                    </children>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" prefHeight="60.0" prefWidth="700.0" spacing="49.0" style="-fx-background-color: #FFFFFF; -fx-border-color: #E2E8F0; -fx-border-width: 1 0 0 0; -fx-padding: 15 25 15 25;" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="12.0" left="20.0" right="23.0" top="17.0" />
+            </padding>
+            <children>
+                <Button id="submitButton" fx:id="submitButton" mnemonicParsing="false" prefHeight="31.0" prefWidth="107.0" style="-fx-background-color: #059669; -fx-font-weight: bold; -fx-background-radius: 8; -fx-text-fill: white; -fx-cursor: hand;" text="Submit" />
+                <Button id="cancelButton" fx:id="cancelButton" mnemonicParsing="false" prefHeight="31.0" prefWidth="103.0" style="-fx-background-color: #E2E8F0; -fx-text-fill: #334155; -fx-background-radius: 8; -fx-cursor: hand;" text="Cancel" />
+            </children>
+        </HBox>
+    </bottom>
+</BorderPane>

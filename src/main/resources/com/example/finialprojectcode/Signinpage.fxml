@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Blend?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.effect.PerspectiveTransform?>
+<?import javafx.scene.effect.Reflection?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="ANCHORPANE" prefHeight="720.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finialprojectcode.SIGNINPAGECONTROLLER">
+   <children>
+      <ImageView fx:id="BGSIGNUP" fitHeight="720.0" fitWidth="1280.0" layoutX="-7.0" layoutY="1.0" pickOnBounds="true" AnchorPane.bottomAnchor="-1.0" AnchorPane.leftAnchor="-7.0" AnchorPane.rightAnchor="7.0" AnchorPane.topAnchor="1.0">
+         <image>
+            <Image url="@../../../images/pexels-eberhardgross-28701196.jpg" />
+         </image>
+         <effect>
+            <DropShadow />
+         </effect>
+      </ImageView>
+      <Button fx:id="backbtn" layoutX="47.0" layoutY="147.0" mnemonicParsing="false" onAction="#onBackClick" prefHeight="38.0" prefWidth="104.0" style="-fx-border-radius: 20; -fx-background-color: rgba(15, 23, 42, 0.75); -fx-border-color: rgba(255, 255, 255, 0.5); -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 13; -fx-background-radius: 20; -fx-padding: 8 20 8 20; -fx-cursor: hand;" text="Back" textFill="WHITE" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="10.0">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="OPEN_HAND" />
+         </cursor>
+      </Button>
+      <VBox alignment="CENTER" layoutX="453.0" layoutY="169.0" prefHeight="340.0" prefWidth="360.0" spacing="18.0" style="-fx-background-color: rgba(15, 23, 42, 0.78); -fx-border-color: rgba(255, 255, 255, 0.2); -fx-background-radius: 16; -fx-background-radius: 16; -fx-effect: (three-pass-box, rgba(0,0,0,0.4), 15, 0, 0, 5);">
+         <padding>
+            <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+         </padding>
+         <children>
+            <Label style="-fx-text-fill: white; -fx-font-weight: bold; -fx-background-size: 24; -fx-font-size: 24;" text="Welcome Back">
+               <font>
+                  <Font name="System Bold Italic" size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="REGNO" prefHeight="38.0" prefWidth="280.0" promptText="REG#(SP26-BCS-000)" style="-fx-background-color: white; -fx-background-radius: 8; -fx-padding: 0 12 0 12; -fx-font-size: 13;">
+               <effect>
+                  <Reflection>
+                     <input>
+                        <Blend>
+                           <topInput>
+                              <PerspectiveTransform />
+                           </topInput>
+                        </Blend>
+                     </input>
+                  </Reflection>
+               </effect>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+            </TextField>
+            <PasswordField fx:id="PASSWORD" prefHeight="38.0" prefWidth="280.0" promptText="PASSWORD" style="-fx-background-color: white; -fx-background-radius: 8; -fx-font-size: 13; -fx-padding: 0 12 0 12;">
+               <effect>
+                  <Reflection />
+               </effect>
+            </PasswordField>
+            <Button fx:id="SIGNINBUTTON" lineSpacing="18.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="147.0" style="-fx-background-color: #2563EB; -fx-border-color: rgba(255, 255, 255, 0.5); -fx-border-radius: 8; -fx-font-weight: bold; -fx-font-size: 14; -fx-background-radius: 8; -fx-text-fill: white; -fx-cursor: P;" text="SIGN IN">
+               <effect>
+                  <Glow />
+               </effect>
+               <cursor>
+                  <Cursor fx:constant="CLOSED_HAND" />
+               </cursor>
+            </Button>
+         </children></VBox>
+   </children>
+</AnchorPane>
